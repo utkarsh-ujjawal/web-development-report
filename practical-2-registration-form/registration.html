@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f4f6;
+      color: #1f2937;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      color: #1e3a8a;
+      text-align: center;
+    }
+
+    .container {
+      background-color: #ffffff;
+      padding: 28px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label.field-label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #9ca3af;
+      border-radius: 5px;
+      box-sizing: border-box;
+      font-size: 15px;
+    }
+
+    .radio-group label {
+      margin-right: 18px;
+      font-weight: normal;
+    }
+
+    .button-group {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 22px;
+      font-size: 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+
+    button[type="submit"] {
+      background-color: #2563eb;
+      color: #ffffff;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #1d4ed8;
+    }
+
+    button[type="reset"] {
+      background-color: #e5e7eb;
+      color: #1f2937;
+    }
+
+    button[type="reset"]:hover {
+      background-color: #d1d5db;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+    }
+
+    th, td {
+      border: 1px solid #9ca3af;
+      padding: 12px;
+      text-align: left;
+    }
+
+    thead {
+      background-color: #1e3a8a;
+      color: #ffffff;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f9fafb;
+    }
+
+    .status-msg {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 6px;
+      background-color: #ecfdf5;
+      border: 1px solid #10b981;
+      color: #065f46;
+      font-weight: bold;
+    }
+
+    .status-msg.info {
+      background-color: #eff6ff;
+      border-color: #3b82f6;
+      color: #1e3a8a;
+    }
+
+    .status-msg.warn {
+      background-color: #fffbeb;
+      border-color: #f59e0b;
+      color: #92400e;
+    }
+
+    button:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Student Registration Form</h1>
+    <form id="registrationForm">
+      <div class="form-group">
+        <label for="name" class="field-label">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email" class="field-label">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone" class="field-label">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="10-digit phone number" pattern="[0-9]{10}" title="Enter a 10-digit phone number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="dob" class="field-label">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+
+      <div class="form-group">
+        <span class="field-label">Gender:</span>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="erp" class="field-label">ERP Number:</label>
+        <input type="text" id="erp" name="erp" placeholder="e.g., RU-26-01006" required>
+      </div>
+
+      <div class="form-group">
+        <label for="course" class="field-label">Course:</label>
+        <select id="course" name="course" required>
+          <option value="">-- Select a Course --</option>
+          <option value="B.Tech CSE AI-ML (Google)">B.Tech CSE (AI &amp; ML) – Association with Google</option>
+          <option value="B.Tech CSE">B.Tech Computer Science</option>
+          <option value="BCA">BCA (Bachelor of Computer Applications)</option>
+          <option value="B.Sc IT">B.Sc Information Technology</option>
+          <option value="BBA">BBA (Bachelor of Business Administration)</option>
+          <option value="MCA">MCA (Master of Computer Applications)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="section" class="field-label">Section:</label>
+        <select id="section" name="section" required>
+          <option value="">-- Select Section --</option>
+          <option value="A">Section A</option>
+          <option value="B">Section B</option>
+          <option value="C">Section C</option>
+          <option value="D">Section D</option>
+          <option value="E">Section E</option>
+          <option value="F">Section F</option>
+          <option value="G">Section G</option>
+          <option value="H">Section H</option>
+          <option value="I">Section I</option>
+          <option value="J">Section J</option>
+          <option value="K">Section K</option>
+          <option value="L">Section L</option>
+        </select>
+      </div>
+
+      <div class="button-group">
+        <button type="submit" id="submitBtn">Register</button>
+        <button type="reset">Clear Form</button>
+      </div>
+      <p id="statusMsg" class="status-msg" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div class="container">
+    <h2>Registered Students</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ERP</th>
+          <th>Student Name</th>
+          <th>Course</th>
+          <th>Section</th>
+        </tr>
+      </thead>
+      <tbody id="studentsTableBody">
+        <tr>
+          <td>RU-26-01006</td>
+          <td>Utkarsh Ujjawal</td>
+          <td>B.Tech CSE (AI &amp; ML) – Association with Google</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>RU-26-01007</td>
+          <td>Priya Verma</td>
+          <td>BCA</td>
+          <td>B</td>
+        </tr>
+        <tr>
+          <td>RU-26-01008</td>
+          <td>Rohan Patel</td>
+          <td>B.Sc Information Technology</td>
+          <td>A</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const form = document.getElementById("registrationForm");
+    const tableBody = document.getElementById("studentsTableBody");
+    const statusMsg = document.getElementById("statusMsg");
+
+    function showStatus(text, type) {
+      statusMsg.className = "status-msg" + (type ? " " + type : "");
+      statusMsg.textContent = text;
+      statusMsg.style.display = "block";
+    }
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const studentName = document.getElementById("name").value.trim();
+      const erp = document.getElementById("erp").value.trim();
+      const courseSelect = document.getElementById("course");
+      const courseText = courseSelect.options[courseSelect.selectedIndex].text;
+      const section = document.getElementById("section").value;
+
+      // Add newly registered student to the table
+      const row = document.createElement("tr");
+
+      const erpCell = document.createElement("td");
+      erpCell.textContent = erp;
+
+      const nameCell = document.createElement("td");
+      nameCell.textContent = studentName;
+
+      const courseCell = document.createElement("td");
+      courseCell.textContent = courseText;
+
+      const sectionCell = document.createElement("td");
+      sectionCell.textContent = section;
+
+      row.appendChild(erpCell);
+      row.appendChild(nameCell);
+      row.appendChild(courseCell);
+      row.appendChild(sectionCell);
+      tableBody.appendChild(row);
+
+      form.reset();
+      showStatus("Registration successful!", "");
+    });
+
+    form.addEventListener("reset", function (resetEvent) {
+      if (resetEvent.isTrusted) {
+        statusMsg.style.display = "none";
+        statusMsg.textContent = "";
+      }
+    });
+  </script>
+</body>
+</html>

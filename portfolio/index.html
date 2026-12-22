@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utkarsh Ujjawal – Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Utkarsh<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Utkarsh Ujjawal</h1>
+        <p class="hero-subtitle">
+          B.Tech CSE (AI &amp; ML) Student in Association with Google at Rungta International Skills University, Bhilai | Aspiring Software Developer.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <button type="button" id="helloBtn" class="btn btn-secondary">Say Hello</button>
+        </div>
+        <p id="greetingMessage" class="greeting-msg" aria-live="polite"></p>
+      </div>
+      <div class="hero-image">
+        <img src="profile.jpg" alt="Utkarsh Ujjawal Profile Photo">
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          I am Utkarsh Ujjawal (ERP: RU-26-01006), pursuing B.Tech CSE (AI &amp; ML) in Association with Google at
+          Rungta International Skills University, Bhilai. I love turning ideas into interactive web pages
+          using Python, HTML, CSS, and JavaScript, and exploring Artificial Intelligence and Machine Learning.
+        </p>
+        <p>
+          When I'm not coding, I enjoy travelling, exploring new places, and working on small personal projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">2026 – Present</span>
+          <h3>B.Tech CSE (AI &amp; ML) – Association with Google</h3>
+          <p class="muted">Rungta International Skills University, Bhilai</p>
+          <p>ERP: RU-26-01006 | Studying Web Development, AI &amp; ML, Python, Data Structures, and Database Systems.</p>
+        </article>
+        <article class="card">
+          <span class="tag">CBSE • 2026 • 75%</span>
+          <h3>Higher Secondary (12th)</h3>
+          <p class="muted">Trident Public School</p>
+          <p>Completed Higher Secondary education under the Central Board of Secondary Education (CBSE) with 75%.</p>
+        </article>
+        <article class="card">
+          <span class="tag">CBSE • 2024 • 90%</span>
+          <h3>Secondary School (10th)</h3>
+          <p class="muted">Resonance International School</p>
+          <p>Completed Secondary School education under the Central Board of Secondary Education (CBSE) with 90%.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-pill">Python</div>
+        <div class="skill-pill">HTML5</div>
+        <div class="skill-pill">CSS3</div>
+        <div class="skill-pill">JavaScript</div>
+        <div class="skill-pill">Responsive Design</div>
+        <div class="skill-pill">Git &amp; GitHub</div>
+        <div class="skill-pill">VS Code</div>
+        <div class="skill-pill">AI &amp; ML Basics</div>
+        <div class="skill-pill">Problem Solving</div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card project-card">
+          <h3>My Introduction Page</h3>
+          <p>A semantic HTML introduction page featuring a photo, education list, hobbies, and social links.</p>
+          <a href="../practical-1-introduction/index.html" class="project-link">Open Project &rarr;</a>
+        </article>
+        <article class="card project-card">
+          <h3>Student Registration Form</h3>
+          <p>An HTML5 registration form with validation, radio buttons, dropdown menu, and student table.</p>
+          <a href="../practical-2-registration-form/registration.html" class="project-link">Open Project &rarr;</a>
+        </article>
+        <article class="card project-card">
+          <h3>My College Webpage</h3>
+          <p>A styled college webpage built with CSS layouts, custom typography, course cards, and hover effects.</p>
+          <a href="../practical-3-college-webpage/index.html" class="project-link">Open Project &rarr;</a>
+        </article>
+        <article class="card project-card">
+          <h3>Simple Calculator</h3>
+          <p>An interactive JavaScript calculator supporting addition, subtraction, multiplication, and division.</p>
+          <a href="../practical-4-calculator/index.html" class="project-link">Open Project &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="card contact-wrapper">
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>Personal Email: <a href="mailto:utkarshujjwal2009@gmail.com">utkarshujjwal2009@gmail.com</a></p>
+          <p>College Email: <a href="mailto:utkarsh.ujjawal@rungta.org">utkarsh.ujjawal@rungta.org</a></p>
+          <p>GitHub: <a href="https://github.com/utkarsh-ujjawal" target="_blank" rel="noopener noreferrer">github.com/utkarsh-ujjawal</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/utkarsh-ujjawal-656770427" target="_blank" rel="noopener noreferrer">linkedin.com/in/utkarsh-ujjawal-656770427</a></p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="contactName" placeholder="Your Name" required>
+          <input type="email" id="contactEmail" placeholder="Your Email" required>
+          <textarea id="contactMsg" rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Utkarsh Ujjawal. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
